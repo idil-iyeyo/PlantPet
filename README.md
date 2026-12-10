@@ -10,7 +10,7 @@ A daily plant-watering virtual pet mini-game for the Flipper Zero, written in C.
 
 ## Download
 
-1. Go to the [Releases](https://github.com/idil-iyeyo/plant_pet/releases/latest) page.
+1. Go to the [Releases](https://github.com/idil-iyeyo/PlantPet/releases/tag/v1.0.0) page.
 2. Under **Assets**, download the latest `plant_pet.fap` file.
 
 > **Firmware Compatibility:** Ensure your Flipper Zero firmware (such as Momentum) matches the SDK API version used to compile the release binary. If you encounter an API version mismatch error on launch, update your firmware or compile the `.fap` from source.
