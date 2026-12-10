@@ -1,0 +1,14 @@
+App(
+    appid="plant_pet",
+    name="Plant Pet",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="plant_pet_app",
+    stack_size=2 * 1024,
+    fap_category="Games",
+    fap_version="1.0",
+    fap_icon="icon.png",
+    fap_icon_assets="images",
+    fap_description="Cozy daily virtual plant watering game",
+    fap_author="@idil",
+    fap_weburl="https://github.com/flipperdevices",
+)
